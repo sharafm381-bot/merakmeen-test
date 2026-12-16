@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://merakmeen-baccalaureate-k7m2.deed.page/sitemap.txt
+Sitemap: https://merakmeen-baccalaureate-k7m2.deed.page/sitemap.xml

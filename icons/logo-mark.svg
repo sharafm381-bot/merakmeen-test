@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="192 238 640 540" role="img" aria-label="مراكمين بكالوريا">
+  <title>مراكمين بكالوريا — شعار الأكوام (شفاف)</title>
+  <defs>
+    <linearGradient id="mk" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#43F5C6"/>
+      <stop offset="1" stop-color="#1FC79C"/>
+    </linearGradient>
+    <linearGradient id="mk2" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#1FC79C"/>
+      <stop offset="1" stop-color="#12866F"/>
+    </linearGradient>
+    <linearGradient id="mk3" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#12866F"/>
+      <stop offset="1" stop-color="#0C6353"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-61.44 -62.56) scale(1.12)">
+    <rect x="262" y="600" width="500" height="118" rx="59.0" fill="url(#mk3)"/>
+    <rect x="300" y="454" width="460" height="118" rx="59.0" fill="url(#mk2)"/>
+    <rect x="268" y="308" width="400" height="118" rx="59.0" fill="url(#mk)"/>
+  </g>
+</svg>

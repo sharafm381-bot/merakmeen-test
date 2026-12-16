@@ -1,0 +1,58 @@
+<!doctype html><html lang="ar" dir="rtl" data-build="20261216T1630"><head>
+<meta name="mk-build" content="20261216T1630">
+<script>/* تحديث ذاتي: نسخة واحدة. مفيش reload لو الصفحة على نفس البيلد، والـscroll بيرجع مكانه */
+(function(){try{
+var m=document.querySelector('meta[name="mk-build"]');var b=m&&m.content;if(!b)return;
+function go(v){try{var g="mk-v-"+v;if(sessionStorage.getItem(g))return;sessionStorage.setItem(g,"1");}catch(e){}
+ try{sessionStorage.setItem("mk-scroll",String(window.scrollY||0));}catch(e){}
+ try{location.replace(location.pathname+"?b="+v+(location.hash||""));}catch(e){}}
+try{var sc=sessionStorage.getItem("mk-scroll");if(sc!==null){sessionStorage.removeItem("mk-scroll");var y=parseInt(sc,10);if(y>0){setTimeout(function(){try{window.scrollTo(0,y);}catch(e){}},70);}}}catch(e){}
+var ctl=("AbortController" in window)?new AbortController():null;
+if(ctl)setTimeout(function(){try{ctl.abort();}catch(e){}},3000);
+fetch("version.json?t="+Date.now(),{cache:"no-store",signal:ctl?ctl.signal:undefined})
+ .then(function(r){return r.json()})
+ .then(function(d){var v=String((d&&(d.v||d.build||d.version))||"");var mm=v.match(/20\d{6}T\d{4}/);if(mm)v=mm[0];if(v&&v!==b)go(v);})
+ .catch(function(){});
+}catch(e){}})();</script>
+
+
+
+
+
+
+
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url('fonts/cairo-400-900.woff2') format('woff2');font-weight:400 900;font-display:block}
+*{margin:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{background:radial-gradient(130% 110% at 88% 4%,#0d3a31 0%,#071c17 45%,#04100d 100%);
+ font-family:Cairo,sans-serif;color:#eaf7f3;position:relative;padding:86px 84px 0;display:flex;flex-direction:column;justify-content:flex-start}
+body::after{content:"";position:absolute;inset:0;border:2px solid rgba(46,230,182,.22);border-radius:0;pointer-events:none}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.5;
+ background:radial-gradient(circle,rgba(46,230,182,.55),transparent 65%);top:-160px;right:-120px}
+.chip{align-self:flex-start;display:inline-block;background:rgba(46,230,182,.14);border:1px solid rgba(46,230,182,.42);
+ color:#8affdf;font-weight:800;font-size:25px;padding:9px 24px;border-radius:999px;margin-bottom:30px}
+h1{font-size:56px;line-height:1.3;max-width:980px;font-weight:900;color:#fff;letter-spacing:-.5px}
+.line{width:150px;height:7px;border-radius:4px;background:linear-gradient(90deg,#2ee6b6,#ff8a3d);margin:28px 0 0}
+.foot{position:absolute;bottom:44px;inset-inline:84px;display:flex;justify-content:space-between;align-items:center;
+ font-size:23px;font-weight:800;color:#9fbdb5}
+.foot b{color:#ff8a3d}
+</style></head><body>
+<div class="glow"></div>
+<div class="chip" id="chip"></div>
+<h1 id="ttl"></h1>
+<div class="line"></div>
+<div class="foot"><span>مراكمين بكالوريا</span><span>تصميم <b>ميدو</b></span></div>
+<script>
+var q=new URLSearchParams(location.search);
+document.getElementById('chip').textContent=q.get('c')||'';
+document.getElementById('ttl').textContent=q.get('t')||'';
+</script><script src="posters.js?v=20261216T1630" defer></script>
+<script id="mk-bfix">(function(){var B=(document.documentElement.getAttribute('data-build')||'').trim();if(!B)return;
+function fix(a){try{var x=new URL(a,location.href);if(x.origin!==location.origin)return;if(/\.(css|js|png|jpe?g|svg|mp4|json|webp|ico|woff2?|txt|xml)$/i.test(x.pathname))return;
+x.searchParams.set('b',B);return x.href}catch(e){return}}
+document.addEventListener('click',function(e){var t=e.target;var a=t&&t.closest?t.closest('a[href]'):null;if(!a)return;
+var h=a.getAttribute('href');if(!h||/^(#|mailto:|tel:|javascript:|data:)/i.test(h))return;var n=fix(a.href);if(n)a.setAttribute('href',n);},true);
+try{var u=new URL(location.href);if(u.origin===location.origin&&u.searchParams.get('b')!==B){u.searchParams.set('b',B);history.replaceState(null,'',u.href);}}catch(e){}
+})();</script></body></html>

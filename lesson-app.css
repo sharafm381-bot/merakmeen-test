@@ -1,0 +1,77 @@
+/* lesson-app.css — تصميم الدرس جوه التطبيق (index) بنفس لغة صفحة الدرس المستقلة.
+   كلاسات lesson.js: .ld-sec/.ld-h/.mat-points/.mat-probs/.lq-inline — CSS بس، مفيش لمس للجافاسكريبت. */
+.ld-crumb{margin:0 0 10px;font-size:13px;color:var(--dim);font-weight:700}
+.ld-crumb a{color:var(--teal);font-weight:900;border-bottom:0}
+.view-title.ld-title{font-size:clamp(27px,7.2vw,42px);line-height:1.3;letter-spacing:-1px;margin:0 0 12px;color:#fff}
+.ld-sub{margin:0 0 6px;color:var(--dim);font-size:13px;line-height:1.9}
+
+/* عنوان القسم: أبيض كبير + شريط برتقالي زي صفحة الدرس */
+.ld-sec{margin:0}
+.ld-h{display:flex;align-items:center;gap:12px;margin:0 0 18px;padding-top:30px;border-top:1px solid rgba(23,61,53,.6);
+  font-size:clamp(21px,5.6vw,27px);font-weight:900;letter-spacing:-.6px;line-height:1.4;color:#fff}
+.ld-h::before{content:"";width:6px;min-height:1.3em;align-self:center;border-radius:4px;
+  background:linear-gradient(180deg,var(--pop),#ffb27a);flex:0 0 auto}
+.ld-sec:first-of-type .ld-h{border-top:0;padding-top:6px}
+
+/* الشرح: صفوف كروت */
+ul.mat-points{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px;background:none;border:0}
+ul.mat-points li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:13px 16px;padding-inline-start:38px;color:var(--ink);font-size:15px;line-height:1.85}
+ul.mat-points li::before{content:"";position:absolute;inset-inline-start:16px;top:1.45em;width:8px;height:8px;
+  border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(46,230,182,.12)}
+
+/* المسألة المحلولة: كارت + ليبل مقروء */
+.mat-probs{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 14px}
+.mat-probs-head{display:inline-block;background:rgba(46,230,182,.1);border:1px solid var(--line);color:var(--teal);
+  font-size:11.5px;font-weight:900;padding:3px 10px;border-radius:999px;margin:0 0 12px;line-height:1.7}
+.prob-q{color:#fff;font-size:15px;font-weight:800;line-height:1.85;margin:0 0 12px}
+.prob-steps{list-style:none;margin:0;padding:0;color:var(--ink);font-size:14.5px;line-height:1.85}
+.prob-steps li{margin:0;padding:9px 0;border-top:1px solid rgba(23,61,53,.62)}
+.prob-steps li:first-child{border-top:0;padding-top:0}
+.prob-steps b{color:var(--teal);font-weight:900}
+.prob-practice{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 10px;overflow:hidden}
+.prob-practice summary{list-style:none;cursor:pointer;padding:13px 16px;color:var(--ink);font-size:15px;font-weight:800;line-height:1.8}
+.prob-practice summary::-webkit-details-marker{display:none}
+.prob-n{display:inline-block;font-size:11.5px;font-weight:900;color:var(--teal);background:rgba(46,230,182,.1);
+  border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-inline-end:8px;line-height:1.7}
+.prob-a{margin:0;padding:12px 16px 14px;border-top:1px solid rgba(23,61,53,.7);color:var(--teal);font-weight:800;font-size:14px;line-height:1.85}
+
+/* الأسئلة: كارت زي .q في صفحة الدرس */
+.lq-inline{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+.lq-q{padding:14px 0;border-top:1px solid rgba(23,61,53,.62)}
+.lq-q:first-child{border-top:0;padding-top:0}
+.quiz-q{margin:0 0 12px;color:#fff;font-size:15.5px;font-weight:800;line-height:1.8}
+.lq-qn{color:var(--teal);font-weight:900;margin-inline-end:6px}
+.quiz-opts{display:grid;gap:8px}
+.quiz-opt{font-family:inherit;text-align:start;background:var(--card2);border:1px solid var(--line);border-radius:12px;
+  padding:11px 13px;color:var(--ink);font-size:14.5px;line-height:1.75;cursor:pointer;transition:border-color .16s,background .16s}
+.quiz-opt:hover{border-color:rgba(46,230,182,.45)}
+.quiz-fb{margin:10px 0 0;padding:11px 14px;border-radius:12px;background:var(--card2);border:1px solid var(--line);
+  border-inline-start:4px solid var(--teal2);color:var(--ink);font-size:14px;font-weight:700;line-height:1.85}
+.lq-empty{margin:0;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--dim);font-size:14px;line-height:1.9}
+.mat-src{margin:18px 0 0;color:var(--dim);font-size:12.5px;line-height:1.9}
+.ld-nav{display:flex;gap:10px;justify-content:space-between;margin:18px 0 0}
+.ld-nav-btn{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;color:var(--ink);
+  font-weight:800;font-size:14px}
+.ld-nav-btn:hover{border-color:var(--teal);color:var(--teal)}
+@media(max-width:420px){ul.mat-points li{padding-inline-start:34px}}
+
+/* الدرس جوه التطبيق بنفس ألوان صفحة الدرس المستقلة (بدون تلوين المادة) */
+body[data-view="lesson"]{--paper:#061815;--paper-2:#061815;--card:#0b2620;--card2:#0e2f27;
+  --ink:#eaf7f3;--muted:#9fbdb5;--dim:#9fbdb5;--line:#173d35;--accent:#2ee6b6;--accent-ink:#061815;
+  --accent-soft:rgba(46,230,182,.15);--pop:#ff8a3d;--teal:#2ee6b6;--teal2:#18a584}
+body[data-view="lesson"] .ld-h,body[data-view="lesson"] .quiz-q,body[data-view="lesson"] .prob-q,
+body[data-view="lesson"] .ld-title{color:#fff}
+body[data-view="lesson"] .ld-h::before{background:linear-gradient(180deg,#ff8a3d,#ffb27a)}
+body[data-view="lesson"] ul.mat-points li,body[data-view="lesson"] .mat-probs,
+body[data-view="lesson"] .lq-inline,body[data-view="lesson"] .quiz-opt,body[data-view="lesson"] .prob-practice{background:var(--card)}
+body[data-view="lesson"] .mat-probs{background:var(--card2)}
+body[data-view="lesson"] .mat-probs-head{color:var(--teal);background:rgba(46,230,182,.1);border-color:var(--line)}
+body[data-view="lesson"] .ld-crumb,body[data-view="lesson"] .ld-sub,body[data-view="lesson"] .mat-src{color:var(--dim)}
+body[data-view="lesson"] .ld-crumb a{color:var(--teal)}
+body[data-view="lesson"] .ld-sub,body[data-view="lesson"] .ld-crumb,body[data-view="lesson"] .mat-src{color:#9fbdb5}
+body[data-view="lesson"] .quiz-opt{color:var(--ink);border-color:var(--line)}
+body[data-view="lesson"] .prob-steps li{color:var(--ink);border-top-color:rgba(23,61,53,.62)}
+
+/* منع خلفية الثيم الفاتحة القديمة من الظهور جوه شاشات التطبيق — الألوان الداكنة لكل مادة زي ما هي */
+body[data-view="lesson"],body[data-view="quiz"]{--subj-bg-1:#061815;--subj-bg-2:#061815;--subj-bg-3:#061815}
